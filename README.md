@@ -7,6 +7,23 @@
 [![Production](https://img.shields.io/badge/النظام-مباشر-success)](https://smart-healthcare-system-orpin.vercel.app)
 [![API](https://img.shields.io/badge/API-/api/v1-blue)](https://smart-healthcare-api-dlr5.onrender.com/api/v1)
 
+
+## 🖼️ لقطات من النظام / Screenshots
+
+<p align="center"><b>تسجيل الدخول — Sign in</b></p>
+<p align="center"><img src="image%20readme/login.png" alt="صفحة تسجيل الدخول / Sign-in page" width="820"/></p>
+
+<p align="center"><b>لوحة التحكم الطبية — Clinical dashboard</b></p>
+<p align="center"><img src="image%20readme/dashboard.png" alt="لوحة التحكم / Dashboard" width="820"/></p>
+
+<p align="center"><b>المخزون الصيدلي — Pharmacy inventory</b></p>
+<p align="center"><img src="image%20readme/inventory.png" alt="المخزون الصيدلي / Pharmacy inventory" width="820"/></p>
+
+<p align="center"><b>قواعد التسعير متعددة الأبعاد — Multi-dimensional pricing rules</b></p>
+<p align="center"><img src="image%20readme/service-pricing.png" alt="التسعير متعدد الأبعاد / Multi-dimensional pricing" width="820"/></p>
+
+---
+
 ## 🔗 رابط الدخول
 
 > ### [https://smart-healthcare-system-orpin.vercel.app](https://smart-healthcare-system-orpin.vercel.app)
@@ -35,11 +52,6 @@
 - كشف تكرار الهاتف برسالة واضحة تدل على الملف الموجود
 - **بوابة المريض**: رابط آمن مؤقت يطلع المريض على مواعيده ونتائجه ووصفاته
 
-
-<p align="center"><img src="image%20readme/patient-record.png" alt="ملف المريض 360" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-reception.png" alt="قائمة الاستقبال" width="820"/></p>
-
 ### 2️⃣ المواعيد والطابور
 - حجز مع **منع التداخل** للطبيب والمريض + فرض أوقات الدوام + مدد قابلة للضبط
 - تأكيد واتساب تلقائي عند الحجز
@@ -52,9 +64,6 @@
 - طلبات مختبر وأشعة من داخل الزيارة — والنتائج ترجع إليها
 - سجلات **append-only**: الموقَّع لا يُعدَّل، التصحيح نسخة جديدة موثقة
 - إجراءات طبية، علاج طبيعي بخطط وجلسات، تقييمات سريرية بقوالب
-
-
-<p align="center"><img src="image%20readme/menu-clinic.png" alt="قائمة العيادة" width="820"/></p>
 
 ### 4️⃣ سلامة الوصفات الدوائية 🛡️
 محرك فحص حتمي (لا يعتمد على AI) مبني على قاعدة معرفة دوائية:
@@ -69,21 +78,9 @@
 - دورة عمل كاملة: طلب ← سحب عينة ← إدخال نتيجة ← اعتماد ← **الطلب مقفل حتى الدفع أو الإعفاء الموثق**
 - حساسيات مضادات حيوية، تقارير أشعة، مخزون مختبر واستهلاك مواد
 
-
-<p align="center"><img src="image%20readme/lab-management.png" alt="إدارة المختبر" width="820"/></p>
-
-<p align="center"><img src="image%20readme/radiology-management.png" alt="إدارة الأشعة والتصوير" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-lab-radiology.png" alt="قائمة المختبر والأشعة" width="820"/></p>
-
 ### 6️⃣ الصيدلية والمخزون
 - دليل أدوية، دفعات بتواريخ صلاحية، صرف FEFO، حركات مخزون موثقة
 - أوامر شراء واستلام من موردين، حدود إعادة طلب، سجل مواد خاضعة للرقابة
-
-
-<p align="center"><img src="image%20readme/pharmacy-dispensing.png" alt="صرف الوصفات" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-pharmacy.png" alt="قائمة الصيدلية والمخزون" width="820"/></p>
 
 ### 7️⃣ المالية والمحاسبة
 - فواتير **بأرقام محسوبة خادمياً** (لا يُوثق حساب العميل أبداً) + ضريبة قيمة مضافة + خصومات
@@ -93,15 +90,6 @@
 - جاهزية **ZATCA** (الفوترة الإلكترونية السعودية) مع QR/UBL للمنشآت السعودية
 - تجميع فواتير، إعفاءات موثقة بتدقيق
 
-
-<p align="center"><img src="image%20readme/invoicing.png" alt="إدارة الفواتير" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-billing.png" alt="قائمة الفواتير والتأمين" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-accounting.png" alt="قائمة النظام المحاسبي" width="820"/></p>
-
-<p align="center"><img src="image%20readme/insurance-company.png" alt="إضافة شركة تأمين" width="820"/></p>
-
 ### 8️⃣ الموارد البشرية والرواتب
 - موظفون بأنواع وظيفية ودرجات، حضور وانصراف بسماحيات تأخير وورديات
 - إجازات بأنواع وموافقات، سلف وخصومات وإضافي
@@ -109,23 +97,11 @@
 - بوابة الموظف: كشف راتب وحضوره وطلبات إجازة برابط آمن
 - تنبيهات انتهاء التراخيص والوثائق
 
-
-<p align="center"><img src="image%20readme/hr-staff.png" alt="إدارة الكادر والموظفين" width="820"/></p>
-
-<p align="center"><img src="image%20readme/license-expiry-alerts.png" alt="تنبيهات انتهاء التراخيص" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-hr.png" alt="قائمة الموارد البشرية" width="820"/></p>
-
 ### 9️⃣ الأمن والتدقيق
 - صلاحيات دقيقة (27+) بأدوار افتراضية + منح/حرمان فردي — **الحرمان يكسب دائماً**
 - قفل حساب بعد محاولات فاشلة + حظر IP تلقائي/يدوي + إدارة جلسات
 - سجل تدقيق شامل: كل تعديل حساس بتفاضيل قبل/بعد، سجل طلبات خام، سجل وصول للسجلات الطبية (HIPAA/PDPL)
 - نسخ احتياطي SQL كامل بترتيب مرجعي + استعادة مع نسخة أمان إلزامية
-
-
-<p align="center"><img src="image%20readme/menu-system-admin.png" alt="قائمة إدارة النظام" width="820"/></p>
-
-<p align="center"><img src="image%20readme/menu-reports.png" alt="قائمة التقارير" width="820"/></p>
 
 ---
 
@@ -143,9 +119,6 @@
 | 🛡️ سلامة الوصفات | تحليل معزز يُضاف للفحص الحتمي |
 
 **المزودون المدعومون**: OpenAI · Groq · Anthropic · OpenRouter · DeepSeek · أي خدمة متوافقة مع OpenAI (حتى نماذج محلية) — مع زر اختبار اتصال حي، وإخفاء المفاتيح بعد الحفظ.
-
-
-<p align="center"><img src="image%20readme/ai-model-binding.png" alt="إدارة ربط نماذج الذكاء الاصطناعي" width="820"/></p>
 
 ### ضوابط الخصوصية الصارمة
 - **إزالة معرفات الهوية إجبارياً**: لا يعبر الحدود نحو أي مزود خارجي سوى العمر والجنس والقوائم السريرية — لا أسماء ولا تواريخ ميلاد ولا هواتف
@@ -170,7 +143,6 @@
 - **عزل المستأجرين**: `FORCE ROW LEVEL SECURITY` — لا استعلام خارج `withTenant()` إطلاقاً
 - السجلات الطبية append-only · الحسابات تُحسب خادمياً · كل عملية مالية موثقة بتدقيق
 - دعم **المزامنة دون اتصال** (offline-first) بعقد حافة وسجل عمليات
-<p align="center"><img src="image%20readme/sync-management.png" alt="إدارة المزامنة" width="820"/></p>
 
 - واجهة متجاوبة بالكامل — مُتحقق منها بالقياس الفعلي على شاشات 360px و390px
 
