@@ -10,17 +10,20 @@
 
 ## 🖼️ لقطات من النظام / Screenshots
 
-<p align="center"><b>تسجيل الدخول — Sign in</b></p>
-<p align="center"><img src="image%20readme/login.png" alt="صفحة تسجيل الدخول / Sign-in page" width="820"/></p>
+<p align="center"><b>ملف المريض 360° — 360° Patient record</b></p>
+<p align="center"><img src="image%20readme/patient-record.png" alt="ملف المريض 360 / 360° Patient record" width="820"/></p>
 
-<p align="center"><b>لوحة التحكم الطبية — Clinical dashboard</b></p>
-<p align="center"><img src="image%20readme/dashboard.png" alt="لوحة التحكم / Dashboard" width="820"/></p>
+<p align="center"><b>إدارة المختبر — Laboratory management</b></p>
+<p align="center"><img src="image%20readme/lab-management.png" alt="إدارة المختبر / Laboratory management" width="820"/></p>
 
-<p align="center"><b>المخزون الصيدلي — Pharmacy inventory</b></p>
-<p align="center"><img src="image%20readme/inventory.png" alt="المخزون الصيدلي / Pharmacy inventory" width="820"/></p>
+<p align="center"><b>إدارة الأشعة والتصوير — Radiology &amp; imaging</b></p>
+<p align="center"><img src="image%20readme/radiology-management.png" alt="إدارة الأشعة / Radiology management" width="820"/></p>
 
-<p align="center"><b>قواعد التسعير متعددة الأبعاد — Multi-dimensional pricing rules</b></p>
-<p align="center"><img src="image%20readme/service-pricing.png" alt="التسعير متعدد الأبعاد / Multi-dimensional pricing" width="820"/></p>
+<p align="center"><b>صرف الوصفات — Prescription dispensing</b></p>
+<p align="center"><img src="image%20readme/pharmacy-dispensing.png" alt="صرف الوصفات / Prescription dispensing" width="820"/></p>
+
+<p align="center"><b>ربط نماذج الذكاء الاصطناعي — AI model binding</b></p>
+<p align="center"><img src="image%20readme/ai-model-binding.png" alt="ربط نماذج الذكاء الاصطناعي / AI model binding" width="820"/></p>
 
 ---
 
