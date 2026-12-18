@@ -243,3 +243,16 @@ Book → Check-in (queue) → Doctor encounter (voice SOAP)
 </div>
 
 *Proprietary — All rights reserved © Smart Healthcare System 2026*
+
+
+---
+
+<div dir="rtl">
+
+## 🔗 المعرض الرقمي الكامل
+
+هذا المشروع جزء من معرض **صقر هراش** للأنظمة الرقمية — استعرض المزيد من الأنظمة والمشاريع مع صور تفصيلية وروابط تجريبية:
+
+**[srhdeveloper.vercel.app — معرض الأنظمة الرقمية](https://srhdeveloper.vercel.app)**
+
+</div>
